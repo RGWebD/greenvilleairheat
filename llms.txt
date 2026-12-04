@@ -1,0 +1,34 @@
+# Greenville Air & Heat
+> Family-owned air conditioning, heating and electrical contractor in Greenville, Texas. Serving North Texas for over 50 Years!
+
+- Phone: (903) 455-8416
+- Email: greenvilleair@att.net
+- Address: 2905 TX-34, Greenville, TX 75402
+- Hours: Mon–Fri 7 AM–7 PM; Sat–Sun 9 AM–3 PM. Rapid emergency service 7 days a week.
+- Licenses: Texas A/C contractor TACL B022990E; Texas electrical contractor TECL 23975. Master Electrician: Eddie Sanders (over 32 years of experience).
+- Experience: over 50 years in the air conditioning industry; over 30 years in the electrical industry. Technicians are third and fourth generation in the trade.
+- Customers: residential, commercial and industrial.
+- Service area: Hunt, Rockwall and Collin Counties: Greenville, Caddo Mills, Campbell, Celeste, Commerce, Lone Oak, Merit, Quinlan, Wolfe City, Union Valley, Poetry, Rockwall, Fate, Heath, Royse City, Rowlett, McKinney, Melissa, Princeton, Farmersville, Josephine, Nevada, Wylie, Sachse, Leonard, Trenton, Sulphur Springs.
+- Brands installed: Goodman, Trane, Rheem. Repairs on all major brands.
+- Specials: $69.00 Fall Tune-Up for first-time customers, valid until December 31, 2026; 10% senior citizen discount on service calls.
+- Financing: GreenSky, Wells Fargo, OneMain Financial. Payment: Cash, Check, Visa, MasterCard, Discover, American Express.
+- Maintenance: Greenville Air Advantage Program (GAP): spring and fall precision tune-up, priority scheduling, reduced pricing on parts, labor and Freon, $250 credit toward an indoor or outdoor unit, $500 credit toward an entire replacement system.
+
+## Pages
+- [Air Conditioning](https://rgwebd.github.io/greenvilleairheat/air-conditioning.html): Repairs on all major brands, replacements, new installations and heat pumps.
+- [Heating](https://rgwebd.github.io/greenvilleairheat/heating.html): Gas, electric, 2-stage and 90 percent furnaces, heat pumps and propane.
+- [Repairs & Replacements](https://rgwebd.github.io/greenvilleairheat/repairs-replacements.html): Rapid emergency service 7 days a week for repairs that can't wait.
+- [Maintenance Program](https://rgwebd.github.io/greenvilleairheat/maintenance-program.html): The Greenville Air Advantage Program: spring and fall precision tune-ups and member credits.
+- [A/C Upgrades](https://rgwebd.github.io/greenvilleairheat/ac-upgrades.html): Still running on R-22? Upgrade to newer, higher-efficiency equipment.
+- [Residential & Commercial HVAC](https://rgwebd.github.io/greenvilleairheat/hvac.html): A complete line of high-quality HVAC products and services for homes and businesses.
+- [Electrical](https://rgwebd.github.io/greenvilleairheat/electrical.html): Industrial, commercial and residential electrical work led by a Master Electrician.
+- [Panel & Service Upgrades](https://rgwebd.github.io/greenvilleairheat/panel-upgrades.html): Give your home the power it needs: more circuits, fewer tripped breakers.
+- [Services](https://rgwebd.github.io/greenvilleairheat/services.html)
+- [Service areas](https://rgwebd.github.io/greenvilleairheat/areas.html)
+- [Hunt County](https://rgwebd.github.io/greenvilleairheat/hunt-county.html)
+- [Rockwall County](https://rgwebd.github.io/greenvilleairheat/rockwall-county.html)
+- [Collin County](https://rgwebd.github.io/greenvilleairheat/collin-county.html)
+- [About](https://rgwebd.github.io/greenvilleairheat/about.html)
+- [Specials & financing](https://rgwebd.github.io/greenvilleairheat/specials.html)
+- [Careers](https://rgwebd.github.io/greenvilleairheat/careers.html)
+- [Contact](https://rgwebd.github.io/greenvilleairheat/contact.html)
